@@ -637,7 +637,7 @@ tr:hover td{background:rgba(168,85,247,.05)}
     <div class="logo-box neon neon-slow"><div class="neon-in" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%">
       <svg class="logo-zap" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
     </div></div>
-    <h1 class="title"><span class="np">KMJ MODZ</span> <span class="nt">PANEL</span></h1>
+    <h1 class="title"><span class="np">SHIVA MODZ</span> <span class="nt">PANEL</span></h1>
     <div class="subtitle">App Control Center &mdash; single file edition</div>
     <div class="login-card neon"><div class="neon-in">
       <form id="login-form">
@@ -653,7 +653,7 @@ tr:hover td{background:rgba(168,85,247,.05)}
 <!-- ================= MAIN APP ================= -->
 <div id="app-screen" class="hidden">
   <header>
-    <div class="brand"><span class="np">KMJ MODZ</span> <span class="nt">APP PANEL</span>
+    <div class="brand"><span class="np">SHIVA MODZ</span> <span class="nt">APP PANEL</span>
       <small id="hdr-sub">CONTROL CENTER</small></div>
     <button class="btn-ghost" id="logout-btn">Logout</button>
   </header>
